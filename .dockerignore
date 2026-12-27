@@ -1,0 +1,42 @@
+
+# Virtual environments
+venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Git files
+.git/
+.gitignore
+
+# VS Code settings
+.vscode/
+
+# Test cache and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local database files
+*.sqlite3
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+
+# Django collected static files
+staticfiles/
+
+# IDE settings
+.idea/
+
+# Logs
+*.log

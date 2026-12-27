@@ -6,6 +6,7 @@ env/
 # Environment variables and secrets
 .env
 .env.*
+!.env.example
 
 # Python generated files
 __pycache__/
@@ -23,3 +24,8 @@ staticfiles/
 # Test and coverage files
 .coverage
 htmlcov/
+
+
+# OS generated files
+.DS_Store
+Thumbs.db
